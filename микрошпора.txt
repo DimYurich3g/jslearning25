@@ -1,0 +1,20 @@
+Логические операторы!
+
+|| (ИЛИ)
+
+alert( true || true );   // true
+alert( false || true );  // true
+alert( true || false );  // true
+alert( false || false ); // false
+
+ИЛИ «||» находит первое истинное значение
+
+
+&& (И)
+alert( true && true );   // true
+alert( false && true );  // false
+alert( true && false );  // false
+alert( false && false ); // false
+
+И «&&» находит первое ложное значение
+
